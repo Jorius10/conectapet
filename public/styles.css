@@ -1,0 +1,679 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+    /* ======== HEADER ======== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color:#57b4ea;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logo img {
+  height: 80px;
+  width: 250px;
+}
+
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+header nav a {
+  color: rgb(255, 255, 255);
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+    /* ======== HERO ======== */
+    .hero {
+      background: url('img/adopcion.png') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      background-color: #0a2d5f;
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .btn-hero {
+      background-color: #e6a90f;
+      color: #0a2d5f;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin: 5px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-hero:hover {
+      background-color: #fff;
+      color: #0a2d5f;
+    }
+
+/* -----------------------INDEX -----------------------*/
+/* Hero Section */
+.hero {
+  height: 90vh; /* ocupa casi toda la pantalla */
+  background: url("img/adopcion.png") no-repeat center center/cover; /* Cambia hero.jpg por tu imagen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.664);
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* oscurece un poco la imagen para resaltar texto */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.btn-hero {
+  background: #ff5252;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-hero:hover {
+  background: #e63939;
+}
+
+
+/* Campañas */
+.campanias {
+  padding: 30px;
+  background: #e5fbbe;
+}
+
+.campanias h2 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 35px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column; /* vertical */
+  background: white;
+  border-radius: 10px;
+  margin: 15px auto;
+  width: 90%;
+  max-width: 600px; /* ancho máximo */
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+
+.card h3 {
+  text-align: center;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin: 10px 0;
+}
+
+.card p {
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  padding: 0 15px 15px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.card-content a {
+  display: inline-block;
+  margin-top: 10px;
+  background: #57b4ea;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+/* Actividades */
+.actividades {
+  padding: 60px 20px;
+  background: #f7f0b665;
+  text-align: center;
+}
+
+.actividades h2 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ text-align: center;
+  font-size: 35px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.actividades-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap; /* se adapta a pantallas pequeñas */
+}
+
+.actividad-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.actividad-card:hover {
+  transform: translateY(-5px);
+}
+
+.actividad-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.actividad-card h3 {
+  margin: 15px;
+  font-size: 1.3rem;
+  color: #ba7c26;
+}
+
+.actividad-card p {
+  margin: 0 15px 15px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.btn-card {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  background: #1c7980;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-card:hover {
+  background: #232983;
+}
+
+
+/* ==================== DONACIONES ==================== */
+.donaciones {
+    padding: 60px 20px;
+    text-align: center;
+    background: #caf6f551;
+}
+.donaciones h2 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #0e0d0d;
+}
+.donaciones-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.donacion-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    width: 280px;
+    transition: transform 0.3s ease;
+}
+.donacion-card:hover {
+    transform: translateY(-5px);
+}
+.donacion-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.donacion-card h3 {
+    margin: 15px 0 10px;
+    color: #333;
+}
+.donacion-card p {
+    padding: 0 15px 15px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.btn-vermas {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  background: #1c7980;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+/* ==================== NOTICIAS ==================== */
+.noticias {
+    padding: 60px 20px;
+    background: url("img/fondoHuellas.jpg") no-repeat center center/cover;
+    text-align: center;
+}
+.noticias h2 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+.noticias-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.noticia {
+    background: white;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+    overflow: hidden;
+}
+.noticia img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.noticia h3 {
+    font-size: 1.2em;
+    margin: 15px;
+    color: #222;
+}
+.noticia p {
+    margin: 0 15px 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    background: #1c7980ce;
+    color: #ffffff;
+    padding: 20px 20px 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-content p{
+  font-family: 'Times New Roman', Times, serif;
+  font-style: italic;
+  font-size: x-large;
+}
+
+.footer-logo img {
+    width:95px;
+    margin-bottom: 10px;
+}
+
+.footer-links h3{
+font-family: 'Courier New', Courier, monospace;
+font-size: 25px
+}
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-links ul li {
+   
+    margin: 5px 0;
+}
+.footer-links ul li a {
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-contact h3{
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 28px;
+}
+
+.footer-contact p{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 18px;
+  padding: 3px;
+}
+.footer-contact .social a {
+   font-family: 'Courier New', Courier, monospace;
+    color: #fff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+.footer-bottom {
+    text-align: center;
+    font-size: 0.9em;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+}
+
+/*----------------------- MASCOTAS SECTION ----------------------*/
+/* Título */
+.page-title {
+  text-align: center;
+  padding: 30px;
+  background: #f7f7f7;
+}
+.page-title h1 {
+  margin: 0;
+  font-size: 2.2em;
+  color: #333;
+}
+.page-title p {
+  color: #666;
+}
+
+/* Filtros */
+.filters {
+  background: #f0f0f0;
+  padding: 20px;
+  text-align: center;
+}
+.filters form select,
+.filters form button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.filters form button {
+  background: #5086c1;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+.filters form button:hover {
+  background: #287a84;
+}
+
+/* Grid de mascotas */
+.pets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+.pet-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden; /* evita que sobresalga la imagen */
+}
+.pet-card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.pet-card img:hover {
+  transform: scale(1.05);
+}
+.pet-card h3 {
+  margin: 10px 0 5px;
+  color: #333;
+}
+.pet-card button {
+  background: #87CEFA;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.pet-card button:hover {
+  background:#87CEFA;
+}
+
+/*Ver mas boton mascotas*/
+.btn-vermas {
+  display: inline-block;
+  background: #5086c1;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.btn-vermas:hover {
+  background: #38608c;
+}
+
+/* ==================== HERO DONACIONES ==================== */
+.hero-donaciones {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://cdn.pixabay.com/photo/2017/06/20/18/23/dog-2428580_1280.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-donaciones .hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-donaciones h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-donaciones p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-donaciones .btn-hero {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff7f50;
+    color: #fff;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.hero-donaciones .btn-hero:hover {
+    background-color: #ff9e6e;
+}
+
+/* ==================== SECCIÓN MOTIVACIÓN ==================== */
+.motivacion {
+    background-color: #fff8f0;
+    text-align: center;
+    padding: 80px 20px;
+    color: #333;
+}
+
+.motivacion h2 {
+    font-size: 2.3rem;
+    color: #ff7f50;
+    margin-bottom: 20px;
+}
+
+.motivacion p {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.motivacion .btn-hero {
+    background-color: #ff7f50;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.motivacion .btn-hero:hover {
+    background-color: #ff9e6e;
+}
+
+/* usuario */
+.registro-container {
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.formulario-registro label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #333;
+}
+
+.formulario-registro input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.formulario-registro button {
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.formulario-registro button:hover {
+  background: #0056b3;
+}
+
+.mensaje {
+  background: #e6ffe6;
+  color: #006600;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.login-link {
+  margin-top: 15px;
+}
+
+
+
+
+
