@@ -3,4 +3,5 @@
 *.log
 *.tmp
 .DS_Store
+/config/db_connect.local.php
 
